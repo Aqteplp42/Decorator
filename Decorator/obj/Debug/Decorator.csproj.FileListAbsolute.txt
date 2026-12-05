@@ -1,0 +1,10 @@
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\bin\Debug\Decorator.exe.config
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\bin\Debug\Decorator.exe
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\bin\Debug\Decorator.pdb
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.csproj.AssemblyReference.cache
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.fMain.resources
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.Properties.Resources.resources
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.csproj.GenerateResource.cache
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.csproj.CoreCompileInputs.cache
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.exe
+C:\Users\Aqtepl\source\repos\Decorator\Decorator\obj\Debug\Decorator.pdb
